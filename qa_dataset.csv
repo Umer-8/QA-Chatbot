@@ -1,0 +1,31 @@
+question,answer
+What is AI?,"AI is artificial intelligence, the simulation of human intelligence by machines."
+What is machine learning?,Machine learning is a subset of AI that lets systems learn from data.
+What is Python?,"Python is a popular, easy-to-read programming language."
+What is data science?,Data science is the field of extracting insights from data.
+How to learn AI?,"Start with Python and machine learning basics, then move to deep learning."
+What is deep learning?,Deep learning is a subset of machine learning based on neural networks.
+What is NLP?,"NLP stands for Natural Language Processing, teaching machines to understand text."
+What is a neural network?,A neural network is a model inspired by the human brain used in deep learning.
+What is supervised learning?,Supervised learning trains a model on labeled input-output data.
+What is unsupervised learning?,Unsupervised learning finds patterns in data without labeled outputs.
+What is a dataset?,A dataset is a structured collection of data used for training or analysis.
+What is TensorFlow?,TensorFlow is an open-source library for machine learning developed by Google.
+What is PyTorch?,PyTorch is an open-source machine learning framework developed by Meta.
+What is scikit-learn?,Scikit-learn is a Python library for classical machine learning algorithms.
+What is pandas?,Pandas is a Python library used for data manipulation and analysis.
+What is numpy?,NumPy is a Python library for numerical computing with arrays.
+What is overfitting?,Overfitting is when a model learns training data too well and fails to generalize.
+What is underfitting?,Underfitting is when a model is too simple to capture patterns in the data.
+What is a chatbot?,A chatbot is a program that simulates conversation with users.
+What is cosine similarity?,Cosine similarity measures how similar two vectors are by the angle between them.
+What is TF-IDF?,TF-IDF measures how important a word is to a document relative to a collection of documents.
+What is regression?,Regression is a technique used to predict continuous numeric values.
+What is classification?,Classification is a technique used to predict discrete categories or labels.
+What is clustering?,Clustering groups similar data points together without predefined labels.
+What is a neural network layer?,A layer is a set of neurons that process inputs and pass outputs to the next layer.
+How do I install Python?,Download Python from python.org and follow the installer instructions.
+How do I install pandas?,Run pip install pandas in your terminal or command prompt.
+What is Git?,Git is a version control system used to track changes in code.
+What is GitHub?,GitHub is a platform for hosting and collaborating on Git repositories.
+What is an API?,An API is a set of rules that lets different software applications communicate.
