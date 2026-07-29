@@ -28,7 +28,3 @@ This chatbot is **retrieval-based**, not generative:
   *closest* match rather than admitting it doesn't know — there is no similarity threshold
   or "I don't understand" fallback in this version, so answers can be irrelevant if the
   query is far outside the domain covered by `qa_dataset.csv`.
-
-No bonus features included (no similarity threshold, multi-domain data, n-grams, Streamlit UI,
-or matched-question highlighting) per request — this is the core TF-IDF + cosine similarity
-retrieval pipeline only.
